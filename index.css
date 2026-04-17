@@ -1,0 +1,20 @@
+.accordion {
+  max-width: 500px;
+  margin: 20px auto;
+}
+
+.accordion-button {
+  background-color: #e9ecef;
+  color: #000;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #ced4da;
+}
+
+.accordion-body {
+  background-color: #f8f9fa;
+}
+h1{
+    text-align: center;
+}
