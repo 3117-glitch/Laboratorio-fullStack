@@ -8,7 +8,7 @@
   color: #000;
 }
 
-.accordion-button:not(.collapsed) {
+.accordion-button{
   background-color: #ced4da;
 }
 
